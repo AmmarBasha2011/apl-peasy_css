@@ -1,20 +1,20 @@
 {
-  "name": "peasy_css",
-  "package": "peasy-css",
-  "version": "1.0.0",
-  "title": "مكتبة peasy_css — مكتبة peasy_css للغة APL للغة APL",
-  "description": "مكتبة peasy_css للغة APL. كلمات عربية للغة APL تلف حزمة peasy_css.",
-  "entry": "peasy_css_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "peasy-css"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "peasy_css"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-peasy_css"
+ "name": "peasy_css",
+ "package": "peasy-css",
+ "version": "1.0.0",
+ "title": "مكتبة peasy_css للغة APL",
+ "description": "مكتبة peasy_css للغة APL. كلمات عربية للغة APL تلف حزمة peasy_css.",
+ "entry": "peasy_css_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "peasy-css"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "peasy_css"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-peasy_css"
 }
